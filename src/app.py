@@ -38,6 +38,30 @@ activities = {
         "schedule": "Mondays, Wednesdays, Fridays, 2:00 PM - 3:00 PM",
         "max_participants": 30,
         "participants": ["john@mergington.edu", "olivia@mergington.edu"]
+    },
+    "Soccer Team": {
+        "description": "Practice dribbling, passing, and match tactics for the school soccer team",
+        "schedule": "Tuesdays and Thursdays, 4:00 PM - 5:30 PM",
+        "max_participants": 18,
+        "participants": []
+    },
+    "Basketball Club": {
+        "description": "Work on shooting, defense, and teamwork in weekly basketball sessions",
+        "schedule": "Wednesdays, 3:45 PM - 5:15 PM",
+        "max_participants": 14,
+        "participants": []
+    },
+    "Art Workshop": {
+        "description": "Explore drawing, painting, and creative techniques in a relaxed studio setting",
+        "schedule": "Mondays, 3:30 PM - 5:00 PM",
+        "max_participants": 16,
+        "participants": []
+    },
+    "Drama Club": {
+        "description": "Build confidence through acting, improv, and stage performance practice",
+        "schedule": "Fridays, 4:00 PM - 5:30 PM",
+        "max_participants": 20,
+        "participants": []
     }
 }
 
